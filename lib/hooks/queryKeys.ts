@@ -1,0 +1,16 @@
+export const qk = {
+  users: ['users'] as const,
+  dashboard: ['dashboard'] as const,
+  reconciliation: ['reconciliation'] as const,
+  inventory: (filters?: unknown) => ['inventory', filters] as const,
+  inventoryItem: (id: string) => ['inventory', 'item', id] as const,
+  itemHistory: (id: string) => ['inventory', 'history', id] as const,
+  transactions: (filters?: unknown) => ['transactions', filters] as const,
+  transaction: (id: string) => ['transactions', 'item', id] as const,
+  pendingApprovals: ['approvals', 'pending'] as const,
+  customers: ['customers'] as const,
+  customer: (id: string) => ['customers', 'item', id] as const,
+  customerTx: (id: string) => ['customers', 'tx', id] as const,
+  auditLog: (filters?: unknown) => ['audit', filters] as const,
+  alerts: (filters?: unknown) => ['alerts', filters] as const,
+};
